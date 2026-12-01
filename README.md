@@ -1,68 +1,54 @@
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=dhruvchaudhari130905&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F216668991%3Fv%3D4" alt="dhruvchaudhari130905 hero visual" />
-</p>
+# Hi, I'm Dhruv Chaudhari
 
-<p align="center"><b>Dhruv Chaudhari</b> · Frontend or full-stack engineer<br/><sub>I'm an AI and Machine Learning student who loves building great tech. Alongside my degree, I'm a full-stack developer with serious expertise in the MERN stack.</sub></p>
+**Full-stack developer · AI & Machine Learning student**
 
-<p align="center"><a href="https://github.com/dhruvchaudhari130905">GitHub</a></p>
+I study Artificial Intelligence and Machine Learning and build full-stack products alongside my degree. My core stack is MERN and TypeScript, and I also build cross-platform mobile apps with React Native and Expo. I enjoy turning hard problems into reliable, well-designed software, from navigation that keeps working without GPS to real-time collaborative tools.
 
-<details open>
-<summary><b>📌 Top projects</b></summary>
-<br/>
+---
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=dhruvchaudhari130905&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F216668991%3Fv%3D4" alt="dhruvchaudhari130905 projects visual" />
-</p>
+## Featured Projects
 
-- [NavGuard](https://github.com/DhruvChaudhari130905/NavGuard) · ★ 1 — This project is a React Native/Expo mobile app called NavGuard that helps drivers stay navigable eve
-- [PitWall](https://github.com/DhruvChaudhari130905/PitWall) · ★ 1
-- [My-Portfolio](https://github.com/DhruvChaudhari130905/My-Portfolio) · ★ 1
-- [Resqmesh](https://github.com/DhruvChaudhari130905/Resqmesh) · ★ 1 —  A React Native/Expo application for emergency response and mesh network management, featuring locat
-- [VLSI-ECG-SOC](https://github.com/DhruvChaudhari130905/VLSI-ECG-SOC) · ★ 1
-- [Travel](https://github.com/DhruvChaudhari130905/Travel) · ★ 1
+| Project | Description | Stack |
+| --- | --- | --- |
+| [**NavGuard**](https://github.com/DhruvChaudhari130905/NavGuard) | Vehicle navigation that keeps working when GNSS is weak, jammed, spoofed or unavailable, using AI-assisted dead reckoning and multi-sensor fusion. | React Native, Expo, TypeScript |
+| [**ResqMesh**](https://github.com/DhruvChaudhari130905/Resqmesh) | Mobile command center for disaster response: offline search-and-rescue coordination, mesh networking, live maps and incident reporting. | React Native, Expo, TypeScript |
+| [**Codem**](https://github.com/DhruvChaudhari130905/Codem) | Chat app with built-in coding battles. Friends compete on timed challenges, ranked by correctness, speed and an AI code review. | TypeScript, Monaco Editor |
+| [**MUX**](https://github.com/DhruvChaudhari130905/MUX) | Multiplayer AI app-building: up to eight people steer one coding agent together. Built for the Nebius × NVIDIA Global AI Hackathon 2026. | Python |
+| [**TradeAI**](https://github.com/DhruvChaudhari130905/TradeAI) | Trading journal and backtesting platform for forex and crypto traders, with AI trade reviews and bar-by-bar market replay. | Next.js, Supabase |
+| [**PitWall**](https://github.com/DhruvChaudhari130905/PitWall) | Formula 1 statistics and race analysis dashboard. | Next.js, TypeScript |
+| [**Travel (Summit)**](https://github.com/DhruvChaudhari130905/Travel) | Travel planner with an HTTP API written in C++ on SQLite. | TypeScript, C++ |
+| [**VLSI-ECG-SOC**](https://github.com/DhruvChaudhari130905/VLSI-ECG-SOC) | System-on-chip design for ECG signal processing. | Verilog |
 
-</details>
+---
 
-<details>
-<summary><b>🧰 Stack</b></summary>
-<br/>
+## Tech Stack
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=dhruvchaudhari130905&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F216668991%3Fv%3D4" alt="dhruvchaudhari130905 stack visual" />
-</p>
+**Languages:** TypeScript · JavaScript · Python · C++ · Verilog
 
-</details>
+**Frontend:** React · Next.js · Tailwind CSS · Framer Motion
 
-<details>
-<summary><b>📊 By the numbers</b></summary>
-<br/>
+**Mobile:** React Native · Expo
 
-<b>11</b> public repositories, <b>9</b> stars, <b>55</b> contributions in the last year, a longest streak of <b>3</b> days and <b>2</b> followers.
+**Backend & Data:** Node.js · Express · MongoDB · Supabase · PostgreSQL · SQLite
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=dhruvchaudhari130905&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F216668991%3Fv%3D4" alt="dhruvchaudhari130905 stats visual" />
-</p>
+**AI / ML:** Python · LLM integration · AI agents
 
-</details>
+**Tools:** Git · GitHub · Vercel · VS Code
 
-<details>
-<summary><b>🟩 Activity</b></summary>
-<br/>
+---
+
+## GitHub Activity
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=dhruvchaudhari130905&theme=neon" alt="dhruvchaudhari130905 contribution activity" />
+  <img src="https://www.gitskins.com/api/section/stats?username=dhruvchaudhari130905&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F216668991%3Fv%3D4" alt="GitHub stats" />
 </p>
-
-</details>
-
-<details>
-<summary><b>👋 Say hello</b></summary>
-<br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=dhruvchaudhari130905&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F216668991%3Fv%3D4" alt="dhruvchaudhari130905 social visual" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=dhruvchaudhari130905&theme=neon" alt="Contribution activity" />
 </p>
 
-</details>
+---
 
-<p align="center"><sub>Dhruv Chaudhari · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+## Get in Touch
+
+I'm open to internships, collaborations and interesting projects. Reach out through [GitHub](https://github.com/DhruvChaudhari130905) or see my work on my [portfolio](https://github.com/DhruvChaudhari130905/Portfolio_website).
