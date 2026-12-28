@@ -4,7 +4,7 @@
 
 I study Artificial Intelligence and Machine Learning and build production software alongside my degree. I started with full-stack MERN and TypeScript apps and cross-platform mobile apps with React Native and Expo. From there I moved into **server-side engineering, DevOps and system design**: building the backend, shipping it and keeping it running in production. I enjoy turning hard problems into reliable, well-designed software, from navigation that keeps working without GPS to real-time collaborative tools and AI agents that fix broken CI.
 
-Portfolio: **[dhruvresum.netlify.app](https://dhruvresum.netlify.app)** · Source: [Portfolio_website](https://github.com/DhruvChaudhari130905/Portfolio_website)
+Portfolio: **[My Resume](https://my-portfolio-lac-beta-hi9mkxrjlb.vercel.app)** · Source: [Portfolio_website](https://github.com/DhruvChaudhari130905/Portfolio_website)
 
 ## Delivery pipeline
 
