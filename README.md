@@ -62,6 +62,16 @@ What I work on:
   <img src="https://www.gitskins.com/api/section/stack?username=dhruvchaudhari130905&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F216668991%3Fv%3D4" alt="dhruvchaudhari130905 stack visual" />
 </p>
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,c,bash,html,css&perline=8" alt="Languages: TypeScript, JavaScript, Python, C++, C, Bash, HTML, CSS" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,react,nextjs,tailwind&perline=8" alt="Frameworks: Node.js, Express, FastAPI, React, Next.js, Tailwind CSS" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=redis,postgres,mongodb,supabase,prisma&perline=8" alt="Data: Redis, PostgreSQL, MongoDB, Supabase, Prisma" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,linux,vercel,netlify,postman,git&perline=8" alt="DevOps and tools: Docker, GitHub Actions, Linux, Vercel, Netlify, Postman, Git" />
+</p>
+
 <pre><code>backend   : Node.js · Express · Fastify · FastAPI · Socket.IO · Zod
 data      : Redis · PostgreSQL · MongoDB · Supabase · Prisma
 queues    : BullMQ · Celery · Redis pub/sub
@@ -69,7 +79,7 @@ devops    : Docker · Docker Compose · GitHub Actions · Caddy · Linux · Verc
 apis      : Postman · Postman CLI · Vitest · Playwright
 frontend  : React · Next.js · React Native · Expo · Tailwind CSS
 ai        : Prompt engineering · Harness engineering · Claude API · NVIDIA NIM
-languages : TypeScript · JavaScript · Python · C++ · Verilog</code></pre>
+languages : TypeScript · JavaScript · Python · C++ · C · Bash · SQL · HTML · CSS · Verilog</code></pre>
 
 ## Keep it moving
 
